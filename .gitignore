@@ -1,0 +1,16 @@
+node_modules
+dist
+.DS_Store
+*.tar.gz
+
+# Data directory (DB + images are on Railway volume, not in repo)
+data/
+
+# Dev screenshots
+screenshots/
+storyboard-*.png
+
+# Dev/research files
+build_report.py
+seed-dark-desert.sh
+CineForge_Competitive_Analysis.pdf

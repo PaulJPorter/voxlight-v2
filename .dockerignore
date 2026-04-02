@@ -1,0 +1,14 @@
+node_modules
+dist
+data
+.DS_Store
+*.tar.gz
+screenshots
+*.png
+!client/**/*.png
+!server/**/*.png
+*.md
+!README.md
+CineForge_Competitive_Analysis.pdf
+build_report.py
+seed-dark-desert.sh
